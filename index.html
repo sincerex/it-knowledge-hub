@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Knowledge Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">IT Knowledge Hub</div>
+    <span class="internal">Portfolio Demo · Fictional Data</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h1>How can we help?</h1>
+      <p>Your centralized IT knowledge and support directory.</p>
+      <input
+        type="search"
+        id="search"
+        placeholder="Search articles, teams, facilities..."
+        aria-label="Search knowledge hub"
+      >
+    </section>
+
+    <section class="resources">
+      <h2>Explore Resources</h2>
+      <div class="grid">
+        <a href="#knowledge" class="card">
+          <h3>Knowledge Base</h3>
+          <p>Find troubleshooting guides and solutions.</p>
+        </a>
+        <a href="#teams" class="card">
+          <h3>Team Directory</h3>
+          <p>Find the right team for each issue.</p>
+        </a>
+        <a href="#facilities" class="card">
+          <h3>Facility Lookup</h3>
+          <p>Search facilities and their regions.</p>
+        </a>
+        <a href="#reports" class="card">
+          <h3>Reports</h3>
+          <p>Explore sample service desk metrics.</p>
+        </a>
+      </div>
+    </section>
+
+    
+<section id="knowledge">
+  <h2>Knowledge Base</h2>
+  <p>Search and explore troubleshooting guides.</p>
+
+  <div id="article-list" class="article-grid"></div>
+
+  <article id="article-detail" class="entry" hidden>
+    <button id="back-to-articles" type="button">
+      ← Back to Articles
+    </button>
+    <h3 id="article-title"></h3>
+    <p id="article-category"></p>
+    <div id="article-steps"></div>
+  </article>
+</section>
+
+
+   
+<section id="teams">
+  <h2>Support Team Directory</h2>
+  <p>Find the correct assignment group for tickets and escalations.</p>
+
+  <div id="team-list" class="article-grid"></div>
+</section>
+
+
+    
+<section id="facilities">
+  <h2>Facility & Region Lookup</h2>
+  <p>Search fictional office and operations locations.</p>
+
+  <div class="facility-filters">
+    <input
+      type="search"
+      id="facility-search"
+      placeholder="Search demo location or code..."
+      aria-label="Search facilities"
+    >
+
+    <select id="region-filter" aria-label="Filter by region">
+      <option value="">All Regions</option>
+      <option value="Headquarters">Central Office</option>
+      <option value="Region 1">Region 1</option>
+      <option value="Region 2">Region 2</option>
+      <option value="Region 3">Region 3</option>
+      <option value="Region 4">Region 4</option>
+    </select>
+
+    <select id="type-filter" aria-label="Filter by facility type">
+      <option value="">All Types</option>
+      <option value="Central Office">Central Office</option>
+      <option value="Office">Offices</option>
+      <option value="Operations">Operations</option>
+    </select>
+  </div>
+
+  <p id="facility-count" aria-live="polite"></p>
+  <div id="facility-list" class="article-grid"></div>
+</section>
+
+
+    <section id="reports">
+      <h2>Reporting Center</h2>
+      <div class="entry">
+        <p>Illustrative metrics only: 42 tickets received, 35 resolved, 7 open. No live reporting integration.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
