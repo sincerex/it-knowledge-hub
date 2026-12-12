@@ -2,6 +2,10 @@
 
 A responsive, client-side prototype for centralized IT support documentation and resource discovery.
 
+## Live Demo
+
+[Launch IT Knowledge Hub](https://sincerex.github.io/it-knowledge-hub/)
+
 ## Features
 - Searchable troubleshooting articles and support team directory
 - Fictional facility directory with region and type filters
